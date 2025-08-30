@@ -1,4 +1,4 @@
 # *Distribución de tareas*
 
-### La distribución de realización de las tareas esta planteada en el [Project Boart](https://github.com/orgs/Biblioteca-comunitaria-digital/projects/5/views/1)
+### La distribución de realización de las tareas esta planteada en el [Project Board](https://github.com/orgs/Biblioteca-comunitaria-digital/projects/5/views/1)
 * La elaboración del README y la Wiki fue realizada de manera colaborativa en una reunión vía Discord, aun que cada uno de los integrantes se orientó principalmente en la realización de su tarea asignada. Por inconvenientes personales y logísticos se tomo la decisión que [lucia8307](https://github.com/lucia8307) y [ValentixoRandom](https://github.com/ValentixoRandom) sean los encargados de subir el README y la Wiki al repositorio.

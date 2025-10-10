@@ -1,9 +1,9 @@
 # _Estructura del sitio_
 ***
 - **INICIO/HOME** 
-- **INICIO DE SESIÓN** 
-- **REGISTRO**
-- **PERFIL**
+- **PRESENTACIÓN**
+- **NOSOTROS**
+- **TECNOLOGÍAS**
 - **Juan Pablo Ramallo:** Aquí va el CV personal
 - **Pablo Valentín Sosa Luque:** Aquí va el CV personal
 - **Lucía Abigail Chavez Sosa:** Aquí va el CV personal

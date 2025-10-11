@@ -11,6 +11,8 @@
 - **Lucía Abigail Chavez Sosa:** Aquí va el CV personal
 - **Cristian Felipe Pasquevich:** Aquí va el CV personal
 - **Alejandro David Garcia Pardo:** Aquí va el CV personal
+- **HTML**
+- **CSS**
 ***
 ## _Menú de navegación_
 #### Nosotros optamos por un menú de navegación ágil como el Menú principal (o de navegación) el cual se encuentra en la parte superior del sitio y este va a contener los enlaces a las diferentes paginas anteriormente mencionadas 

@@ -36,4 +36,14 @@
 * **Cristian Felipe Pasquevich:** Aquí va el CV personal
 * **Alejandro David Garcia Pardo:** Aquí va el CV personal
 
+#### Y un menú proveniente de **TECNOLOGÍAS** para contener los enlaces a:
+* **HTML** 
+* **CSS**
+* **JavaScript**
+* **Python**
+* **MySQL**
+* **WordPress**
+* **Bootstrap**
+
+
 

@@ -13,3 +13,4 @@
 ***
 
 ## 🗒️ Notas
+El Nombre del proyecto se modificó de **Biblioteca Comunitaria** a **Development Team** ya que le anterior nombre no representaba al proyecto

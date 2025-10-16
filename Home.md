@@ -1,1 +1,15 @@
-Welcome to the tienda-virtual wiki!
+# Bienvenidos a la Wiki del proyecto **Development Team**
+
+***
+
+## 👨‍💻 Equipo de Desarrollo
+
+- **[Juan Pablo Ramallo](https://github.com/juampiramallo)**
+- **[Pablo Valentín Sosa Luque](https://github.com/ValentixoRandom)**
+- **[Lucía Abigail Chavez Sosa](https://github.com/lucia8307)**
+- **[Cristian Felipe Pasquevich](https://github.com/CristianPasquevich)**
+- **[Alejandro David Garcia Pardo](https://github.com/coffee-pardo)** 
+
+***
+
+## 🗒️ Notas
